@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.casasbrilar.com.br/sitemap.xml (Este é um placeholder, o sitemap.xml precisará ser gerado e enviado)
